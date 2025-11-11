@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Coffee Haven</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #2b1b12;
+            color: #f5deb3;
+            font-family: "Trebuchet MS", sans-serif;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .login-box {
+            background-color: rgba(43, 27, 18, 0.9);
+            width: 300px;
+            padding: 25px;
+            margin: auto;
+            border-radius: 15px;
+            box-shadow: 0 0 10px #000;
+        }
+
+        input[type="text"], input[type="password"] {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 5px;
+        }
+
+        input[type="submit"] {
+            background-color: #5a3e2b;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #7a563b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="login-box">
+        <h2>☕ Coffee Haven Login</h2>
+        <form action="index.html" method="get">
+            <label for="username">Username:</label><br>
+            <input type="text" id="username" name="username" placeholder="Enter username" required><br>
+
+            <label for="password">Password:</label><br>
+            <input type="password" id="password" name="password" placeholder="Enter password" required><br>
+
+            <input type="submit" value="Login">
+        </form>
+    </div>
+</body>
+</html>
